@@ -26,8 +26,7 @@ services:
       - SOLR_MODE=${SOLR_MODE:-standalone}
     volumes:
       - "typo3-solr:/var/solr/"
-      - ".:/mnt/ddev_config"
-      - "ddev-global-cache:/mnt/ddev-global-cache"
+      - ".:/mnt/ddev_config:ro"
 
   web:
     volumes:
